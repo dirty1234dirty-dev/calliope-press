@@ -79,10 +79,10 @@ The first confirms audience and outcome before offering options. The second buil
 ## Demo
 
 <p align="center">
-  <a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Calliope Press · Content Studio 15-second autoplay demo" width="100%"></a>
+  <a href="assets/demo.mp4"><img src="assets/demo.webp" alt="Calliope Press · Content Studio 15-second autoplay demo" width="100%"></a>
 </p>
 
-<sub>The GIF loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
+<sub>The 960×540, 20 fps WebP loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
 
 ## How auto-trigger works
 
@@ -131,7 +131,7 @@ calliope-press/
 │   ├── banner.jpg                   # 1600×500 series banner
 │   ├── demo.png                     # 1792×1024 key visual
 │   ├── demo.mp4                     # 15-second, 720p demo (with audio)
-│   └── demo.gif                     # 15-second autoplay GIF (8 fps)
+│   └── demo.webp                     # 15-second autoplay WebP (20 fps)
 ├── references/
 │   ├── content-workflow.md           # Brief, topics, research, outline, draft
 │   ├── deai-and-edit.md              # Three-pass de-AI edit and meaning-preserving cuts
