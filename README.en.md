@@ -207,3 +207,14 @@ MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; k
 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=calliope-press) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
 
 If this skill saves you time, star the repository or share it with someone who needs it.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：內容 Agent Skill · 選題 · 寫稿 · 去 AI 味 · 多平台改寫（點開展開）</summary>
+
+**繁中**：內容技能、內容 Agent Skill、選題、調研、寫稿、口播腳本、小紅書選題、公眾號文章、抖音、去 AI 味、潤稿、一稿多平台、爆款標題、開頭鉤子
+
+**English**: content agent skill · topic research · article drafting · spoken-video script · hook writing · de-AI editing · cross-platform adaptation · xiaohongshu · wechat articles
+
+</details>

@@ -198,3 +198,14 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 ## English summary
 
 Calliope Press is a standalone Agent Skill for the content pipeline: clarifying audience and outcome, proposing topic options, saving research notes with sources, outlining, drafting, structural editing, de-AI polishing, and platform-specific adaptation. It enforces one promise per piece, sourced claims, no invented anecdotes, a read-aloud test, and platform limits. It runs without other projects or external services and degrades to interviews and checklists when search is unavailable. Licensed MIT.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：內容 Agent Skill · 選題 · 寫稿 · 去 AI 味 · 多平台改寫（點開展開）</summary>
+
+**繁中**：內容技能、內容 Agent Skill、選題、調研、寫稿、口播腳本、小紅書選題、公眾號文章、抖音、去 AI 味、潤稿、一稿多平台、爆款標題、開頭鉤子
+
+**English**: content agent skill · topic research · article drafting · spoken-video script · hook writing · de-AI editing · cross-platform adaptation · xiaohongshu · wechat articles
+
+</details>
