@@ -242,6 +242,17 @@ If this skill saves you time, star the repository or share it with someone who n
 
 ---
 
+## Star history
+
+<p align="center">
+  <a href="https://star-history.com/#dirty1234dirty-dev/calliope-press&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dirty1234dirty-dev/calliope-press&type=Date&theme=dark">
+      <img src="https://api.star-history.com/svg?repos=dirty1234dirty-dev/calliope-press&type=Date" alt="Star history of calliope-press" width="600">
+    </picture>
+  </a>
+</p>
+
 <details>
 <summary>🔎 關鍵詞 / Keywords：內容 Agent Skill · 選題 · 寫稿 · 去 AI 味 · 多平台改寫（點開展開）</summary>
 
