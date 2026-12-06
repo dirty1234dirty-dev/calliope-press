@@ -3,7 +3,7 @@ name: calliope-press
 description: "把一個想法做成可發布的內容：從選題、調研、大綱、寫稿，到結構編輯、去 AI 味潤稿與多平台改寫，每一步都有可檢查的完成條件。Use when the user asks for topic ideas, research notes, article drafts, spoken video scripts, hook writing, de-AI editing, or adapting one piece across platforms. 觸發詞：選題、小紅書、抖音、口播腳本、公眾號文章、潤稿、AI 味、改寫、多平台分發、爆款、影片大綱、開頭鉤子、大綱、調研、寫稿。"
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   language: "zh-TW"
   tags: [content-creation, editing, social-media, video-scripts, research]
 ---
